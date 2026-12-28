@@ -1,4 +1,4 @@
-package com.example.simplecalculator;
+package com.hamadamsp.simplecalculator;
 
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
